@@ -1,9 +1,11 @@
-<h1 align="center">
-  <img src="ascii-portrait.png" height="140" align="middle" alt="ASCII portrait of Shishir" />
+<p align="center">
   <a href="https://mybroskicicada3301.github.io/ShishirSudeeshNambiar/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=34&pause=1000&color=E23140&center=true&vCenter=true&width=420&height=60&lines=Shishir+S.+Nambiar" align="middle" alt="Shishir S. Nambiar" />
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-still.svg">
+      <img src="assets/banner.svg" width="100%" alt="A night workbench in pixel art: an oscilloscope scrolls a green waveform, a sensor board blinks its status LEDs, steam lifts off a red mug and stars twinkle through the window" />
+    </picture>
   </a>
-</h1>
+</p>
 
 <p align="center"><i>Give in to the pull of a good problem.</i></p>
 
