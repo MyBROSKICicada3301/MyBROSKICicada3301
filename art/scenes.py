@@ -240,3 +240,60 @@ if __name__ == "__main__":
     for s in ALL:
         p, sh = make_sheet(s)
         print(f"{p}  {sh.size[0]}x{sh.size[1]}  {os.path.getsize(p):,} bytes")
+
+
+# ----------------------------------------------------------------- dies
+# Six silicon dies, coloured from Shishir's own stack, waking in sequence.
+_DIES = [
+    ("C",          (101, 154, 210)),
+    ("Python",     (255, 212, 59)),
+    ("Java",       (237, 139, 0)),
+    ("Vue",        (65, 184, 131)),
+    ("Figma",      (162, 89, 255)),
+    ("Signature",  (226, 49, 64)),
+]
+_DIE_X0, _DIE_W, _DIE_GAP = 180, 24, 10
+
+
+def _dim(rgb, k=0.22):
+    return tuple(int(c * k) for c in rgb)
+
+
+def draw_dies(f):
+    """A power rail waking six dies left to right, one per frame pair."""
+    img = Image.new("RGB", (SW, SH), P["night"])
+    d = ImageDraw.Draw(img)
+    front = (f / SF) * (len(_DIES) + 1) - 0.5
+
+    rail_x1 = _DIE_X0 + len(_DIES) * _DIE_W + (len(_DIES) - 1) * _DIE_GAP
+    box(d, 170, 20, rail_x1 + 8, 26, P["pcb_dark"])          # board
+    box(d, 170, 20, rail_x1 + 8, 21, P["pcb"])
+
+    for i, (_, col) in enumerate(_DIES):
+        dx = _DIE_X0 + i * (_DIE_W + _DIE_GAP)
+        on = front >= i
+        if i:                                                # trace in
+            tx = dx - _DIE_GAP
+            box(d, tx, 22, dx, 24,
+                P["edge_on"] if front >= i - 0.5 else P["edge"])
+        box(d, dx, 13, dx + _DIE_W, 33, P["bezel"])          # package
+        box(d, dx, 13, dx + _DIE_W, 15, P["bezel_hi"])
+        for pin in range(dx + 3, dx + _DIE_W - 2, 4):        # legs
+            box(d, pin, 10, pin + 2, 13, P["pin"])
+            box(d, pin, 33, pin + 2, 36, P["pin"])
+        face = col if on else _dim(col)
+        box(d, dx + 5, 18, dx + _DIE_W - 5, 29, face)        # the die itself
+        if on:
+            box(d, dx + 6, 19, dx + 9, 21, tuple(min(255, c + 60) for c in col))
+            for g in range(1, 3):                            # glow onto board
+                d.point((dx + _DIE_W // 2, 33 + g), fill=_dim(col, 0.5 / g))
+    return img
+
+
+ALL = [s for s in ALL if s["name"] != "neural"] + [
+    dict(name="dies", w=SW, h=SH, frames=SF, cols=SC, draw=draw_dies,
+         ms=SF * 110, labels=[heading("INFINITY STONES")],
+         alt="Section heading, Infinity Stones, over pixel art of six "
+             "silicon chip dies on a circuit board, each a different colour, "
+             "lighting up one after another along a copper trace"),
+]

@@ -65,8 +65,8 @@ Outside of code I play basketball and tennis, follow FC Barcelona, and watch mor
 </details>
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/neural-still.svg">
-  <img src="assets/neural.svg" width="100%" alt="Section heading, Infinity Stones, over pixel art of a four-layer neural network with a pulse crossing it" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/dies-still.svg">
+  <img src="assets/dies.svg" width="100%" alt="Section heading, Infinity Stones, over pixel art of six silicon chip dies on a circuit board, each a different colour, lighting up one after another along a copper trace" />
 </picture>
 
 <p align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="38" alt="C" title="C" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="38" alt="Python" title="Python" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="38" alt="Java" title="Java" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="38" alt="TypeScript" title="TypeScript" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="38" alt="JavaScript" title="JavaScript" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="38" alt="HTML5" title="HTML5" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="38" alt="CSS3" title="CSS3" /></p>
