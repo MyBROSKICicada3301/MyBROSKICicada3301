@@ -17,20 +17,24 @@
 
 Third-year Technical Computer Science student at the University of Twente, doing an individual minor in BioRobotics and Cyber-Physical Systems. C firmware for sensor boards, models small enough to run on a Raspberry Pi, and the backends behind them.
 
+<h2>
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/rover-still.svg">
   <img src="assets/rover.svg" width="100%" alt="Section heading, Missions logged, over pixel art of a six-wheeled rover crossing rocky ground under a starfield, its dish antenna sending out a pulse" />
 </picture>
+</h2>
 
 | Role | Where | When |
 | --- | --- | --- |
 | Embedded System Engineer: rover sensor board firmware in C (STM32H7, FreeRTOS, Protobuf) | [RoboTeam Twente](https://github.com/RoboTeamTwente) | Sep 2025 to Jul 2026 |
 | AI Intern: n8n competitor-finding workflow on Gemini 2.5 Pro into PostgreSQL | [AI Kyro](https://aikyro.com/finarc) | Jul to Aug 2025 |
 
+<h2>
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/space-still.svg">
   <img src="assets/space.svg" width="100%" alt="Section heading, Campaigns, over pixel art of a small survey craft drifting past a ringed planet through moving stars" />
 </picture>
+</h2>
 
 **Embedded and edge**
 
@@ -64,10 +68,12 @@ Outside of code I play basketball and tennis, follow FC Barcelona, and watch mor
 
 </details>
 
+<h2>
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/dies-still.svg">
   <img src="assets/dies.svg" width="100%" alt="Section heading, Infinity Stones, over pixel art of six silicon chip dies on a circuit board, each a different colour, lighting up one after another along a copper trace" />
 </picture>
+</h2>
 
 <p align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="38" alt="C" title="C" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="38" alt="Python" title="Python" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="38" alt="Java" title="Java" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="38" alt="TypeScript" title="TypeScript" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="38" alt="JavaScript" title="JavaScript" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="38" alt="HTML5" title="HTML5" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="38" alt="CSS3" title="CSS3" /></p>
 
@@ -75,14 +81,16 @@ Outside of code I play basketball and tennis, follow FC Barcelona, and watch mor
 
 <p align="center"><img src="https://img.shields.io/badge/STM32H7-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="STM32H7" /> <img src="https://img.shields.io/badge/FreeRTOS-5BA300?style=flat-square" alt="FreeRTOS" /> <img src="https://img.shields.io/badge/PlatformIO-F5822A?style=flat-square&logo=platformio&logoColor=white" alt="PlatformIO" /> <img src="https://img.shields.io/badge/Protobuf-4285F4?style=flat-square&logo=google&logoColor=white" alt="Protobuf" /> <img src="https://img.shields.io/badge/Hailo_NPU-1E1E1E?style=flat-square" alt="Hailo NPU" /> <img src="https://img.shields.io/badge/YOLO11-111F68?style=flat-square" alt="YOLO11" /></p>
 
-<p align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="38" alt="React" title="React" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" height="38" alt="Vue.js" title="Vue.js" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/threejs/threejs-original.svg" height="38" alt="Three.js" title="Three.js" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="38" alt="Spring" title="Spring" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="38" alt="FastAPI" title="FastAPI" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" height="38" alt="Flask" title="Flask" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/streamlit/streamlit-original.svg" height="38" alt="Streamlit" title="Streamlit" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tomcat/tomcat-original.svg" height="38" alt="Apache Tomcat" title="Apache Tomcat" /></p>
+<p align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="38" alt="React" title="React" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" height="38" alt="Vue.js" title="Vue.js" />&emsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/threedotjs/E6EDF3"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/threejs/threejs-original.svg" height="38" alt="Three.js" title="Three.js" /></picture>&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="38" alt="Spring" title="Spring" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="38" alt="FastAPI" title="FastAPI" />&emsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/flask/E6EDF3"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" height="38" alt="Flask" title="Flask" /></picture>&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/streamlit/streamlit-original.svg" height="38" alt="Streamlit" title="Streamlit" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tomcat/tomcat-original.svg" height="38" alt="Apache Tomcat" title="Apache Tomcat" /></p>
 
-<p align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="38" alt="PostgreSQL" title="PostgreSQL" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="38" alt="SQLite" title="SQLite" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="38" alt="MySQL" title="MySQL" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" height="38" alt="Supabase" title="Supabase" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-original.svg" height="38" alt="Firebase" title="Firebase" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="38" alt="Docker" title="Docker" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" height="38" alt="Nginx" title="Nginx" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="38" alt="Linux" title="Linux" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="38" alt="Git" title="Git" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="38" alt="Figma" title="Figma" /></p>
+<p align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="38" alt="PostgreSQL" title="PostgreSQL" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="38" alt="SQLite" title="SQLite" />&emsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/mysql/4479A1"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="38" alt="MySQL" title="MySQL" /></picture>&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" height="38" alt="Supabase" title="Supabase" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-original.svg" height="38" alt="Firebase" title="Firebase" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="38" alt="Docker" title="Docker" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" height="38" alt="Nginx" title="Nginx" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="38" alt="Linux" title="Linux" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="38" alt="Git" title="Git" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="38" alt="Figma" title="Figma" /></p>
 
+<h2>
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/terminal-still.svg">
   <img src="assets/terminal.svg" width="100%" alt="Section heading, Imperial Records, shown as output on a pixel art CRT terminal with a blinking cursor and a drifting scanline" />
 </picture>
+</h2>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=MyBROSKICicada3301&amp;hide_border=true&amp;background=0D1117&amp;stroke=30363D&amp;ring=3FB950&amp;fire=7EE787&amp;currStreakNum=E6EDF3&amp;sideNums=E6EDF3&amp;currStreakLabel=3FB950&amp;sideLabels=C9D1D9&amp;dates=8B949E" alt="Total contributions, current streak and longest streak for MyBROSKICicada3301" />
