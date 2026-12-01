@@ -1,4 +1,3 @@
-<!-- ASCII portrait next to the animated name -->
 <h1 align="center">
   <img src="ascii-portrait.png" height="140" align="middle" alt="ASCII portrait of Shishir" />
   <a href="https://mybroskicicada3301.github.io/ShishirSudeeshNambiar/">
@@ -20,7 +19,6 @@ I'm a third-year Technical Computer Science student at the University of Twente,
 
 I joined RoboTeam Twente as a software applicant, got put on embedded, and stayed there. I spent the last year as the only engineer on the rover's sensor board. Outside of code I play basketball and tennis, follow FC Barcelona, and watch more Star Wars and Marvel than I should.
 
-<!-- Experience -->
 ## Missions logged
 
 | Role | Where | When |
@@ -28,7 +26,6 @@ I joined RoboTeam Twente as a software applicant, got put on embedded, and staye
 | Embedded System Engineer: rover sensor board firmware in C (STM32H7, FreeRTOS, Protobuf) | [RoboTeam Twente](https://github.com/RoboTeamTwente) | Sep 2025 to Jul 2026 |
 | AI Intern: n8n workflow that finds a company's competitors with Gemini 2.5 Pro and stores them in PostgreSQL; fixes on aikyro.com | [AI Kyro](https://aikyro.com/finarc) | Jul to Aug 2025 |
 
-<!-- Projects -->
 ## Campaigns
 
 **Embedded and edge**
@@ -52,7 +49,6 @@ I joined RoboTeam Twente as a software applicant, got put on embedded, and staye
 - [blasf1/MintEDGE](https://github.com/blasf1/MintEDGE/pull/19): the default simulation kept failing because the OpenStreetMap servers were busy. My pull request fetches only roads and adds more fallback servers.
 - [RoboTeam Twente website](https://roboteamtwente.nl): moved the team site to a self-hosted platform. I wrote the backend, fixed the slow image loading and set up the content database. Java, PostgreSQL, Nginx, Docker.
 
-<!-- Tech stack -->
 ## Infinity Stones
 
 <p align="center"><b>Languages</b></p>
@@ -68,18 +64,15 @@ I joined RoboTeam Twente as a software applicant, got put on embedded, and staye
 <p align="center"><b>Data, infra &amp; design</b></p>
 <p align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="PostgreSQL" title="PostgreSQL" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="40" alt="SQLite" title="SQLite" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="MySQL" title="MySQL" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" height="40" alt="Supabase" title="Supabase" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-original.svg" height="40" alt="Firebase" title="Firebase" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="Docker" title="Docker" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" height="40" alt="Nginx" title="Nginx" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="Linux" title="Linux" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git" title="Git" />&emsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="Figma" title="Figma" /></p>
 
-<!-- GitHub Stats -->
 ## Imperial Records
 
-<div align="center">
-  <img height="140em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MyBROSKICicada3301&theme=radical" alt="GitHub stats" />
-  <img height="140em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MyBROSKICicada3301&theme=radical" alt="Repos per language" />
-  <img height="140em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MyBROSKICicada3301&theme=radical" alt="Most-committed languages" />
-</div>
+<p align="center">
+  <a href="https://vigilante.ocix.in/audit/MyBROSKICicada3301"><img src="https://vigilante.ocix.in/api/badge/MyBROSKICicada3301" alt="Vigilante streak" /></a>
+</p>
 
-<div align="center">
+<p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random dev quote" />
-</div>
+</p>
 
 <hr>
 
