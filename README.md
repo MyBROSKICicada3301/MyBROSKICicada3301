@@ -15,7 +15,7 @@
   <img src="https://img.shields.io/badge/Enschede%2C_NL-555?style=flat-square&logo=googlemaps&logoColor=white" alt="Enschede, Netherlands" />
 </p>
 
-Third-year Technical Computer Science at the University of Twente, on an individual minor in BioRobotics and Cyber-Physical Systems. C firmware for sensor boards, models small enough to run on a Raspberry Pi, and the backends behind them.
+Third-year Technical Computer Science student at the University of Twente, doing an individual minor in BioRobotics and Cyber-Physical Systems. C firmware for sensor boards, models small enough to run on a Raspberry Pi, and the backends behind them.
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/rover-still.svg">
@@ -34,29 +34,29 @@ Third-year Technical Computer Science at the University of Twente, on an individ
 
 **Embedded and edge**
 
-- [ERC-Embedded](https://github.com/RoboTeamTwente/ERC-Embedded) — rover sensor board firmware. C, STM32H7, FreeRTOS. ~700 hours, all on the real board.
-- Ecological AI Threat System — YOLO11n pruned and quantised to INT8 (4.26 MB) on a Pi 5 with a Hailo NPU. ~45 FPS, no frames leave the device.
-- DAM#21 — remote monitoring for a model dam. Pi sensor services into a Java/Tomcat dashboard.
+- [ERC-Embedded](https://github.com/RoboTeamTwente/ERC-Embedded): rover sensor board firmware. C, STM32H7, FreeRTOS. ~700 hours, all on the real board.
+- Ecological AI Threat System: YOLO11n pruned and quantised to INT8 (4.26 MB) on a Pi 5 with a Hailo NPU. ~45 FPS, no frames leave the device.
+- DAM#21: remote monitoring for a model dam. Pi sensor services into a Java/Tomcat dashboard.
 
 **Solo missions**
 
-- [UpThere](https://github.com/MyBROSKICicada3301/UpThere) — ~36,000 satellites and debris on a live 3D globe. SGP4 in Web Workers, one draw call.
-- [FPL-Teamsheet](https://github.com/MyBROSKICicada3301/FPL-Teamsheet) — Fantasy Premier League planner from a team ID alone. No dependencies.
-- [Code-Symphony-Compiler](https://github.com/MyBROSKICicada3301/Code-Symphony-Compiler) — plays C programs as music. Loops set rhythm, types pick instruments.
-- [Exegol-Vault](https://github.com/MyBROSKICicada3301/Exegol-Vault) — password manager. bcrypt master password, Fernet per entry.
-- [SWISHR](https://github.com/MyBROSKICicada3301/SWISHR) — basketball shooting form from video, with voice cues. MediaPipe, Vue.
-- [F1](https://github.com/MyBROSKICicada3301/F1) — Streamlit dashboard for race data and telemetry, on FastF1.
-- [atomic-clock](https://github.com/MyBROSKICicada3301/atomic-clock) — world clock to the millisecond, with a map picker. Vue 3, Firebase.
+- [UpThere](https://github.com/MyBROSKICicada3301/UpThere): ~36,000 satellites and debris on a live 3D globe. SGP4 in Web Workers, one draw call.
+- [FPL-Teamsheet](https://github.com/MyBROSKICicada3301/FPL-Teamsheet): Fantasy Premier League planner that needs only your team ID, and no dependencies.
+- [Code-Symphony-Compiler](https://github.com/MyBROSKICicada3301/Code-Symphony-Compiler): plays C programs as music. Loops set rhythm, types pick instruments.
+- [Exegol-Vault](https://github.com/MyBROSKICicada3301/Exegol-Vault): password manager. bcrypt master password, Fernet per entry.
+- [SWISHR](https://github.com/MyBROSKICicada3301/SWISHR): basketball shooting form from video, with voice cues. MediaPipe, Vue.
+- [F1](https://github.com/MyBROSKICicada3301/F1): Streamlit dashboard for race data and telemetry, on FastF1.
+- [atomic-clock](https://github.com/MyBROSKICicada3301/atomic-clock): world clock to the millisecond, with a map picker. Vue 3, Firebase.
 
 **Alliance contributions**
 
-- [blasf1/MintEDGE #19](https://github.com/blasf1/MintEDGE/pull/19) — fixed simulations failing on busy OpenStreetMap servers: roads only, more fallbacks.
-- [RoboTeam Twente website](https://roboteamtwente.nl) — moved the team site to self-hosting. Backend, image loading, content database.
+- [blasf1/MintEDGE #19](https://github.com/blasf1/MintEDGE/pull/19): fixed simulations failing on busy OpenStreetMap servers: roads only, more fallbacks.
+- [RoboTeam Twente website](https://roboteamtwente.nl): moved the team site to self-hosting. Backend, image loading, content database.
 
 <details>
 <summary>The longer version</summary>
 
-I joined RoboTeam Twente as a software applicant, got put on embedded, and stayed there. I spent the last year as the only engineer on the rover's sensor board — it reads flow, pH, pressure and load-cell sensors plus an Xsens IMU, written in C and PlatformIO on an STM32H7 with FreeRTOS, and every hour of it was tested on the physical board.
+I joined RoboTeam Twente as a software applicant, got put on embedded, and stayed there. I spent the last year as the only engineer on the rover's sensor board. It reads flow, pH, pressure and load-cell sensors plus an Xsens IMU, written in C and PlatformIO on an STM32H7 with FreeRTOS, and all of it was tested on the physical board.
 
 On the Ecological AI Threat System, background-only training images cut false positives from 14.3% to 6.9%. I did the hardware, the alarm module and the database.
 
