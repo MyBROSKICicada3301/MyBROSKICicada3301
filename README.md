@@ -39,8 +39,12 @@ Third-year Technical Computer Science student at the University of Twente, doing
 **Embedded and edge**
 
 - [ERC-Embedded](https://github.com/RoboTeamTwente/ERC-Embedded): rover sensor board firmware. C, STM32H7, FreeRTOS. ~700 hours, all on the real board.
-- Ecological AI Threat System: YOLO11n pruned and quantised to INT8 (4.26 MB) on a Pi 5 with a Hailo NPU. ~45 FPS, no frames leave the device.
-- DAM#21: remote monitoring for a model dam. Pi sensor services into a Java/Tomcat dashboard.
+- Ecological AI Threat System: YOLO11n pruned and quantised to INT8 (4.26 MB) on a Pi 5 with a Hailo NPU. ~45 FPS, no frames leave the device. University of Twente team project.
+- DAM#21: remote monitoring for a model dam. Pi sensor services into a Java/Tomcat dashboard. University of Twente team project.
+
+**Squad missions**
+
+- [SWISHR](https://github.com/MyBROSKICicada3301/SWISHR): basketball shooting form from video, with voice cues. MediaPipe, Vue. University of Twente team project.
 
 **Solo missions**
 
@@ -48,7 +52,6 @@ Third-year Technical Computer Science student at the University of Twente, doing
 - [FPL-Teamsheet](https://github.com/MyBROSKICicada3301/FPL-Teamsheet): Fantasy Premier League planner that needs only your team ID, and no dependencies.
 - [Code-Symphony-Compiler](https://github.com/MyBROSKICicada3301/Code-Symphony-Compiler): plays C programs as music. Loops set rhythm, types pick instruments.
 - [Exegol-Vault](https://github.com/MyBROSKICicada3301/Exegol-Vault): password manager. bcrypt master password, Fernet per entry.
-- [SWISHR](https://github.com/MyBROSKICicada3301/SWISHR): basketball shooting form from video, with voice cues. MediaPipe, Vue.
 - [F1](https://github.com/MyBROSKICicada3301/F1): Streamlit dashboard for race data and telemetry, on FastF1.
 - [atomic-clock](https://github.com/MyBROSKICicada3301/atomic-clock): world clock to the millisecond, with a map picker. Vue 3, Firebase.
 
