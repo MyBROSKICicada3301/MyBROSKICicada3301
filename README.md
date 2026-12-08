@@ -12,7 +12,6 @@
 <p align="center">
   <a href="https://mybroskicicada3301.github.io/ShishirSudeeshNambiar/"><img src="https://img.shields.io/badge/Portfolio-E23140?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/shishir-s-nambiar/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <img src="https://img.shields.io/badge/Enschede%2C_NL-555?style=flat-square&logo=googlemaps&logoColor=white" alt="Enschede, Netherlands" />
 </p>
 
 Third-year Technical Computer Science student at the University of Twente, doing an individual minor in BioRobotics and Cyber-Physical Systems. C firmware for sensor boards, models small enough to run on a Raspberry Pi, and the backends behind them.
