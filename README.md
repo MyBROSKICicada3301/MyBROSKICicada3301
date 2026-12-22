@@ -95,7 +95,7 @@ Outside of code I play basketball and tennis, follow FC Barcelona, and watch mor
 </h2>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=MyBROSKICicada3301&amp;hide_border=true&amp;background=0D1117&amp;stroke=30363D&amp;ring=3FB950&amp;fire=7EE787&amp;currStreakNum=E6EDF3&amp;sideNums=E6EDF3&amp;currStreakLabel=3FB950&amp;sideLabels=C9D1D9&amp;dates=8B949E&amp;v=2" alt="Total contributions so far, current streak and longest streak for MyBROSKICicada3301" />
+  <img src="https://streak-stats.demolab.com?user=MyBROSKICicada3301&amp;hide_border=true&amp;background=0D1117&amp;stroke=30363D&amp;ring=3FB950&amp;fire=7EE787&amp;currStreakNum=E6EDF3&amp;sideNums=E6EDF3&amp;currStreakLabel=3FB950&amp;sideLabels=C9D1D9&amp;dates=8B949E&amp;v=4" alt="Total contributions so far, current streak and longest streak for MyBROSKICicada3301" />
 </p>
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random dev quote" />
